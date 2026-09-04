@@ -77,7 +77,6 @@ http://polytechnique-montr-al.gitlab.io/log2995/20261/equipe-112/LOG2995-112/#/h
 ### DevOps / Deployment
 - GitLab CI/CD pipelines  
 - AWS EC2 (server hosting)  
-- GitLab Pages (frontend hosting)  
 - SSH deployment automation  
 
 ---
